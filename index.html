@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MYM DENTIST</title>
+  <style>
+    :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --accent: #0284c7; --border: #e2e8f0; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Tahoma, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    .wrap { max-width: 860px; margin: 32px auto; padding: 0 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin-bottom: 24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04); }
+    h1 { margin-top: 0; color: var(--accent); font-size: 1.7rem; }
+    h2 { margin-top: 22px; font-size: 1.15rem; color: #0369a1; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p, li { color: var(--muted); font-size: 0.97rem; }
+    .meta { font-size: 0.9rem; color: #64748b; margin-bottom: 18px; }
+    .en { direction: ltr; text-align: left; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>سياسة الخصوصية — تطبيق MYM DENTIST</h1>
+      <div class="meta">آخر تحديث: 2026-12-29 | معرّف الحزمة: <code>com.mymdentist.app</code></div>
+
+      <p>يُعد <strong>MYM DENTIST</strong> نظاماً لإدارة عيادات طب الأسنان يعمل بمبدأ التخزين المحلي أولاً (Local-First) على أجهزة العيادة الخاصة بالعميل.</p>
+
+      <h2>1. البيانات المخزنة محلياً</h2>
+      <p>جميع بيانات المرضى، المواعيد، الفواتير، المخططات السنية، والصور الطبية تُحفظ محلياً في قاعدة بيانات SQLite مشفّرة/مؤمّنة على جهاز العيادة نفسه، ولا يتم رفعها إلى أي خوادم خارجية مملوكة للمطور.</p>
+
+      <h2>2. استخدام واجهات Google Drive API</h2>
+      <p>عند تفعيل المستخدم ميزة النسخ الاحتياطي أو مزامنة الملفات عبر حسابه الشخصي في Google Drive، يطلب التطبيق الصلاحيات المحدودة التالية فقط:</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/drive.file</code> و <code>https://www.googleapis.com/auth/drive.appdata</code>: لإنشاء وحفظ واستعادة النسخ الاحتياطية وملفات العيادة داخل مجلد التطبيق الخاص فقط، دون الوصول إلى بقية ملفات المستخدم.</li>
+        <li><code>email</code> و <code>userinfo.profile</code>: لعرض البريد الإلكتروني المرتبط بالحساب داخل إعدادات المزامنة فقط.</li>
+      </ul>
+      <p>يتوافق استخدام التطبيق لبيانات Google تماماً مع <strong>سياسة بيانات مستخدمي خدمات Google API</strong> بما في ذلك متطلبات <strong>الاستخدام المحدود (Limited Use)</strong>. لا نقوم ببيع أو مشاركة أو استخدام بيانات Google لأغراض إعلانية أو لتدريب نماذج ذكاء اصطناعي.</p>
+
+      <h2>3. الترخيص والمزامنة المحلية</h2>
+      <ul>
+        <li><strong>تفعيل الترخيص:</strong> يُستخدم الاتصال السحابي الآمن فقط للتحقق من مفتاح الترخيص وصلاحية جهاز العيادة، ولا يتضمن أي بيانات طبية للمرضى.</li>
+        <li><strong>المزامنة عبر الشبكة المحلية (LAN):</strong> تتم مباشرة بين أجهزة نفس العيادة داخل شبكة Wi-Fi/LAN المحلية.</li>
+      </ul>
+
+      <h2>4. حذف البيانات وإلغاء الصلاحية</h2>
+      <p>يمكن للمستخدم فصل حساب Google Drive أو إيقاف المزامنة في أي وقت من داخل إعدادات التطبيق، أو عبر صفحة أذونات حساب Google: <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</p>
+
+      <h2>5. التواصل</h2>
+      <p>لأي استفسار حول الخصوصية: <a href="mailto:mod.star2.03@gmail.com">mod.star2.03@gmail.com</a></p>
+    </div>
+
+    <div class="card en">
+      <h1>Privacy Policy — MYM DENTIST</h1>
+      <div class="meta">Last updated: 2026-12-29 | App ID: <code>com.mymdentist.app</code></div>
+
+      <p><strong>MYM DENTIST</strong> is a local-first dental clinic management application designed for Windows and Android devices.</p>
+
+      <h2>1. Local Data Storage</h2>
+      <p>Patient records, appointments, dental charts, billing data, and clinic media are stored locally on the clinic's own devices in a local SQLite database. Developer servers do not store or access patient medical records.</p>
+
+      <h2>2. Google Drive API &amp; OAuth Scopes</h2>
+      <p>Only when a clinic administrator explicitly connects their Google account for cloud backup or media backup, the app requests the minimum necessary scopes:</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/drive.file</code> and <code>https://www.googleapis.com/auth/drive.appdata</code>: Strictly used to create, update, list, and restore MYM DENTIST backup archives and clinic files in the app's own Drive folder without accessing unrelated Drive files.</li>
+        <li><code>email</code> and <code>userinfo.profile</code>: Used solely to display the connected account address in the app's Sync Settings screen.</li>
+      </ul>
+      <p>MYM DENTIST's use and transfer of information received from Google APIs strictly adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the <strong>Limited Use</strong> requirements. User data is never sold, shared with third parties, or used for advertising.</p>
+
+      <h2>3. Licensing &amp; LAN Sync</h2>
+      <ul>
+        <li><strong>Licensing:</strong> Cloud verification is used solely for clinic license validation and device provisioning metadata, never patient records.</li>
+        <li><strong>Local Network (LAN) Sync:</strong> Optional device-to-device synchronization occurs strictly within the clinic's private local network.</li>
+      </ul>
+
+      <h2>4. Data Retention &amp; Revoking Access</h2>
+      <p>You may disconnect Google Drive at any time from the app's Settings screen or revoke access via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Permissions</a>. Local data remains under your full control on your devices.</p>
+
+      <h2>5. Contact Us</h2>
+      <p>If you have questions regarding this Privacy Policy, please contact: <a href="mailto:mod.star2.03@gmail.com">mod.star2.03@gmail.com</a></p>
+    </div>
+  </div>
+</body>
+</html>
